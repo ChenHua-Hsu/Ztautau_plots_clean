@@ -6,6 +6,7 @@ every figure.
 
 | folder | what |
 |---|---|
+| `calibration/2026-12-07_final-before-after/` | final calibration (2026-12-07): data and MC before and after the calibration, selected variables and every variable of eight control and signal regions |
 | `calibration/2026-12-04_r8-idlowp/` | nominal calibration (2026-12-04): constants including the low-momentum lepton ID scale factors, dE/dx, lepton ID validation, before/after validation, method drawings |
 | `calibration/2026-12-01_r7-kkmcv2/` | previous calibration (2026-12-01): ID, momentum, HPC, photon, dE/dx, validation, control regions, cutflows, per-point fits |
 
